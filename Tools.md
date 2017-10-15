@@ -9,4 +9,4 @@
 3. CentOS挂载共享文件夹<br/>
 `sudo vmhgfs-fuse .host:/Share /mnt/hgfs/Share`<br/>
 4. 分配共享文件夹的权限<br/>
-`sudo vmhgfs-fuse -o nonempty,allow_other .host:/Share /mnt/hgfs`
+`sudo vmhgfs-fuse -o nonempty,allow_other .host:/Share /mnt/hgfs/Share`
