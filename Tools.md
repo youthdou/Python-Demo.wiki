@@ -1,5 +1,5 @@
 ## 虚拟机centos下找不到共享文件夹
-参考：
+参考：<br/>
 [虚拟机centos下找不到共享文件夹](http://blog.csdn.net/roodyszz2013/article/details/56276173#reply)<br/>
 [vmhgfs-fuse permission denied issue](https://unix.stackexchange.com/questions/310458/vmhgfs-fuse-permission-denied-issue)
 
