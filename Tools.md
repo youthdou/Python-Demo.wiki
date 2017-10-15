@@ -7,6 +7,6 @@
 2. 查看使用的共享文件夹<br/>
 `vmware-hgfsclient`<br/>
 3. CentOS挂载共享文件夹<br/>
-`sudo vmhgfs-fuse .host:/share /mnt/hgfs`<br/>
+`sudo vmhgfs-fuse .host:/Share /mnt/hgfs/Share`<br/>
 4. 分配共享文件夹的权限<br/>
 `sudo vmhgfs-fuse -o nonempty,allow_other .host:/Share /mnt/hgfs`
