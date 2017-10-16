@@ -4,6 +4,8 @@
 `git status` <br />
 `git commit -m "log message"` <br />
 `git commit -a`
+* 撤销修改
+`git checkout -- file`
 
 ## 修改git默认的编辑器nano为vim
 `git config --global core.editor vim`
