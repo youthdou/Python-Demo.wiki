@@ -1,10 +1,9 @@
 ## 常用命令
-`
-git pull origin master <br/>
-git push origin master <br />
-git status <br />
-git commit -m "log message" <br />
-git commit -a`
+`git pull origin master` <br/>
+`git push origin master` <br />
+`git status` <br />
+`git commit -m "log message"` <br />
+`git commit -a`
 
 ## 修改git默认的编辑器nano为vim
 `git config --global core.editor vim`
