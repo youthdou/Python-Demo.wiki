@@ -4,6 +4,8 @@
 `git status` <br />
 `git commit -m "log message"` <br />
 `git commit -a`
+* rename <br />
+`git mv old_file_name new_file_name`
 * 撤销修改 <br />
 `git checkout -- file`
 
