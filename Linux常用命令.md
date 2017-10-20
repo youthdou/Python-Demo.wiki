@@ -10,5 +10,6 @@
 
 ## Ubuntu安装SSH
 参考：[Ubuntu环境下SSH的安装及使用](http://blog.csdn.net/netwalk/article/details/12952051) <br />
-安装命令：`sudo apt-get install openssh-server` <br />
-查看是否安装成功：`ps -e | grep ssh` <br />
+* 安装命令：`sudo apt-get install openssh-server` <br />
+
+* 查看是否安装成功：`ps -e | grep ssh` <br />
