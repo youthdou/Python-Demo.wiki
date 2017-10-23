@@ -13,3 +13,7 @@
 * 安装命令：`sudo apt-get install openssh-server` <br />
 
 * 查看是否安装成功：`ps -e | grep ssh` <br />
+
+## deb包安装
+参考：[添加、删除和更新应用程序](https://help.ubuntu.com/kubuntu/desktopguide/zh_CN/manual-install.html) <br />
+`sudo dpkg -i 软件包名.deb`
