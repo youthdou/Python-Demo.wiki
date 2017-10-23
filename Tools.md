@@ -2,4 +2,4 @@
 ## [git](https://github.com/youthdou/Python-Demo/wiki/git)
 ## [Linux](https://github.com/youthdou/Python-Demo/wiki/Linux%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
 ## [Windows](https://github.com/youthdou/Python-Demo/wiki/Windows%E5%91%BD%E4%BB%A4)
-
+## [浏览器插件](https://github.com/youthdou/Python-Demo/wiki/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8F%92%E4%BB%B6)
