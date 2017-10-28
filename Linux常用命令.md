@@ -18,7 +18,6 @@
 参考：[添加、删除和更新应用程序](https://help.ubuntu.com/kubuntu/desktopguide/zh_CN/manual-install.html) <br />
 `sudo dpkg -i 软件包名.deb`
 
-## 新增用户
-参考：[新增用户](https://github.com/youthdou/Python-Demo/wiki/%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B7) <br />
+## [新增用户](https://github.com/youthdou/Python-Demo/wiki/%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B7)
 
 ## [SeLinux](https://github.com/youthdou/Python-Demo/wiki/SeLinux)
