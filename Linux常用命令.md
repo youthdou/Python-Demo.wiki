@@ -22,4 +22,4 @@
 
 ## [SeLinux](https://github.com/youthdou/Python-Demo/wiki/SeLinux)
 
-## [Samba安装](http://www.cnblogs.com/lixiangqin/p/6200637.html)
+## [Samba安装](https://github.com/youthdou/Python-Demo/wiki/Samba%E5%AE%89%E8%A3%85)
