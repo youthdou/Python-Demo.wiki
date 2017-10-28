@@ -20,3 +20,5 @@
 
 ## 新增用户
 参考：[新增用户](https://github.com/youthdou/Python-Demo/wiki/%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B7) <br />
+
+## [SeLinux](https://github.com/youthdou/Python-Demo/wiki/SeLinux)
