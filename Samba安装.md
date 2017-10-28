@@ -9,7 +9,7 @@
 `chmod o+rw /home/youthdou/Share`
 
 ## 配置SELinux
-`semanage fcontext -a -t samba_share_t "/home/youthdou/Share(/.*)?`<br />     
+`semanage fcontext -a -t samba_share_t "/home/youthdou/Share(/.*)?`<br />
 `restorecon -R -v /home/youthdou/Share </pre>`
 
 ## 配置防火墙
