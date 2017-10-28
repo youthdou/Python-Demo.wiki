@@ -19,7 +19,7 @@
 `yum install samba`
 
 ## 配置samba
-`vim /etc/samba/smb.conf`
+`vim /etc/samba/smb.conf` <br />
 [youthdou]  
      comment = Directory of youthdou  
      path = /home/youthdou/Share  
