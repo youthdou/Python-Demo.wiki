@@ -3,6 +3,7 @@
 [【Fedora20】 samba配置](http://blog.csdn.net/joeblackzqq/article/details/39087455)<br />
 [fedora21下ssh和防火墙设置](http://blog.csdn.net/u012948976/article/details/49126313)<br />
 [samba的简单用法总结](http://www.cnblogs.com/lemon-le/p/6096166.html)<br />
+[Ubuntu下配置支持Windows访问的samba共享](http://blog.csdn.net/i_chips/article/details/19191957)<br />
 
 ## 新建目录
 `mkdir /home/youthdou/Share` <br />
