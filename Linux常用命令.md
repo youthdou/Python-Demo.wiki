@@ -23,3 +23,7 @@
 ## [SeLinux](https://github.com/youthdou/Python-Demo/wiki/SeLinux)
 
 ## [Samba安装](https://github.com/youthdou/Python-Demo/wiki/Samba%E5%AE%89%E8%A3%85)
+
+## find命令
+只查找当前目录下，不搜索任何当前目录下的所有子目录 <br />
+`find . -maxdepth 1 -name "*sql"`
