@@ -8,7 +8,9 @@
 * [爬取企查查](https://github.com/yaochenkun/EnterpriseInformationSpider)
 
 ## 彩蛋
-[好玩的Python彩蛋](https://foofish.net/python-easter-eggs.html)
-`python -m SimpleHTTPServer  # python2  
-python -m http.server  # python3`
+[好玩的Python彩蛋](https://foofish.net/python-easter-eggs.html) <br />
+`
+python -m SimpleHTTPServer  # python2    
+python -m http.server  # python3  
+`
 
