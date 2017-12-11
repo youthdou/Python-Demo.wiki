@@ -9,8 +9,8 @@
 
 ## 彩蛋
 [好玩的Python彩蛋](https://foofish.net/python-easter-eggs.html) <br />
-`
+```
 python -m SimpleHTTPServer  # python2    
 python -m http.server  # python3  
-`
+```
 
