@@ -7,3 +7,8 @@
 * [Beautiful Soup 4.2.0 文档](https://www.crummy.com/software/BeautifulSoup/bs4/doc/index.zh.html)
 * [爬取企查查](https://github.com/yaochenkun/EnterpriseInformationSpider)
 
+## 彩蛋
+[好玩的Python彩蛋](https://foofish.net/python-easter-eggs.html)
+`python -m SimpleHTTPServer  # python2
+python -m http.server  # python3`
+
